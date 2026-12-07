@@ -1,0 +1,5 @@
+Dec  5 02:40:03 suspect-ubuntu kernel: [86412.331] usb 2-1: new high-speed USB device number 5 using xhci_hcd
+Dec  5 02:40:04 suspect-ubuntu kernel: [86412.512] usb 2-1: Product: Cruzer Blade
+Dec  5 02:40:04 suspect-ubuntu kernel: [86412.512] usb 2-1: Manufacturer: SanDisk
+Dec  5 02:40:04 suspect-ubuntu kernel: [86412.512] usb 2-1: SerialNumber: 4C530001230505117123
+Dec  5 02:40:06 suspect-ubuntu kernel: [86414.870] sd 6:0:0:0: [sdb] Attached SCSI removable disk

@@ -1,0 +1,14 @@
+Dec  5 02:12:01 suspect-ubuntu CRON[2210]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec  5 02:14:03 suspect-ubuntu sshd[2301]: Failed password for invalid user test from 203.0.113.9 port 51022 ssh2
+Dec  5 02:14:09 suspect-ubuntu sshd[2303]: Failed password for invalid user oracle from 203.0.113.9 port 51030 ssh2
+Dec  5 02:14:15 suspect-ubuntu sshd[2305]: Failed password for admin from 203.0.113.9 port 51041 ssh2
+Dec  5 02:14:21 suspect-ubuntu sshd[2307]: Failed password for admin from 203.0.113.9 port 51049 ssh2
+Dec  5 02:14:30 suspect-ubuntu sshd[2309]: Failed password for admin from 203.0.113.9 port 51055 ssh2
+Dec  5 02:20:11 suspect-ubuntu sshd[2315]: Accepted password for admin from 203.0.113.9 port 51102 ssh2
+Dec  5 02:20:11 suspect-ubuntu sshd[2315]: pam_unix(sshd:session): session opened for user admin by (uid=0)
+Dec  5 02:22:40 suspect-ubuntu sudo:    admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/sbin/useradd -o -u 0 -g 0 -d /home/.sysupd -s /bin/bash sysupd
+Dec  5 02:22:41 suspect-ubuntu useradd[2330]: new user: name=sysupd, UID=0, GID=0, home=/home/.sysupd, shell=/bin/bash
+Dec  5 02:23:05 suspect-ubuntu sudo:    admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/passwd sysupd
+Dec  5 02:31:12 suspect-ubuntu sudo:    admin : TTY=pts/0 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/nano /etc/crontab
+Dec  5 02:44:50 suspect-ubuntu sshd[2315]: pam_unix(sshd:session): session closed for user admin
+Dec  6 09:01:22 suspect-ubuntu sshd[2511]: Accepted publickey for ravi from 192.168.1.20 port 60112 ssh2

@@ -1,0 +1,4 @@
+Start-Date: 2026-12-05  02:26:30
+Commandline: apt install -y netcat nmap
+Install: netcat:amd64 (1.226), nmap:amd64 (7.94)
+End-Date: 2026-12-05  02:26:55
